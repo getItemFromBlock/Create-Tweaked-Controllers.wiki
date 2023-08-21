@@ -1,3 +1,3 @@
 # Welcome to the Create-Tweaked-Controllers wiki!
 
-<img src="src/main/resources/logo.png" width="" height="100">
+![](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/blob/main/src/main/resources/logo.png)
