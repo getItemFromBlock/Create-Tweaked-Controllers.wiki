@@ -17,10 +17,10 @@ After enabling the advanced mode, the "Controller configurations" button in the 
 
 <img src="https://github.com/getItemFromBlock/Create-Tweaked-Controllers/assets/73895594/ef90e9d3-45e8-455f-b895-9a182e8bda31" height="400" />
   
-The gamepad image will change depending on the inputs you press, you can use it to check you current layout.  
+The gamepad input display will change depending on the inputs you press, you can use it to check you current layout.  
 The save and Load buttons at the bottom are used to save/load to file. The profile that you configure needs to be saved manually. The file is located at "<minecraft folder>/config/gamepad_profiles/". For now one file is used, but this might change in the future.  
 
-Click on an input to change it. While an input is being bind, the corresponding gamepad input will show on the controller image. Keep in mind that mouse movement count as input sources. You should let your joystick/trigger in its default position before binding it to an axis input.  
+Click on an input to change it. While an input is being bind, the corresponding gamepad input will show on the controller input display. Keep in mind that mouse movement count as input sources. You should let your joystick/trigger in its default position before binding it to an axis input.  
 Supported inputs are : keyboard keys, mouse buttons, mouse cursor axis, joystick buttons and joystick axis. Each input type can be configured.  
 Button inputs (keyboard, mouse buttons and joystick buttons) have an option to invert the value.  
 Axis inputs have more options, like a min and max bound.
