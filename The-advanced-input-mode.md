@@ -1,6 +1,7 @@
 The advanced input mode will emulate a virtual gamepad that you can bind to any of the supported inputs. This mod lets you do a lot of things, like use joysticks/keyboard/mouse, remap axis or buttons, or even add a deadzone to your gamepad.  
 Unlike the simple mode, it require some settings to work.  
-The advanced mode relies on a custom input system different from the one used by Minecraft. This means that you cannot configure your inputs for the mod directly in the keybind menu.
+The advanced mode relies on a custom input system different from the one used by Minecraft. This means that you cannot configure your inputs for the mod directly in the keybind menu.  
+The custom input menu will take priority when you use the controller in-game. This means that you can safely bind a key that would otherwise do something in-game (like the movement keys or mouse buttons). if you bind the right mouse button, you can still exit the controller by either pressing the controller exit key (default to tab, can be changed in the vanilla keybing menu) or the escape key. The escape key will always work even if you manage to bind it.
 
 ## Enabling the advanced mode
 
