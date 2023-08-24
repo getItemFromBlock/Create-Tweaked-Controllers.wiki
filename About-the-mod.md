@@ -15,7 +15,7 @@ Each axis will output a redstone value between 0 and 15 depending of the axis va
 
 The controller can takes input from a controller, a joystick, a keyboard or a mouse.  
 There is two input methods :  
-- The simple mode
-- the advanced mode
+- [The simple mode](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/The-simple-input-mode)
+- [The advanced mode](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/The-advanced-input-mode)
   
 The simple mode is enabled by default. this mode will behave like the first version of the mod; it will take inputs from your gamepad using the layout provided by GLFW. You might prefer this mode if you have a compatible gamepad, as it does not requires any settings to work. However if you don't have a gamepad, or if you have something like a joystick or if you just want to remap your bindings you will need to use the advanced mode.
