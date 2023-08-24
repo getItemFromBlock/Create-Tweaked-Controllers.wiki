@@ -22,5 +22,6 @@ The save and Load buttons at the bottom are used to save/load to file. The profi
 
 Click on an input to change it. While an input is being bind, the corresponding gamepad input will show on the controller input display. Keep in mind that mouse movement count as input sources. You should let your joystick/trigger in its default position before binding it to an axis input.  
 Supported inputs are : keyboard keys, mouse buttons, mouse cursor axis, joystick buttons and joystick axis. Each input type can be configured.  
+In the config of an input, the two bottom box ("Output value as ...") show the data after being processed by the current settings.  
 Button inputs (keyboard, mouse buttons and joystick buttons) have an option to invert the value.  
 Axis inputs have more options, like a min and max bound.
