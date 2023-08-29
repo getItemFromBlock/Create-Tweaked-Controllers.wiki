@@ -28,12 +28,12 @@ If done correctly, the "output value as axis" box should return to 0 when you le
 
 The mouse cursor can be used as an axis input source. However, it is a little more complicated than a joystick axis.
 First of all the mouse cursor requires some keybinds to work:
-- Grab mouse movement (hold)
+- Grab mouse movement
 - Center mouse cursor  
 
 Theses keybinds are located in the vanilla keybind screen.
-The first key is used in-game to lock the camera and send the mouse movement to the controller. You need to hold this key while you want to lock the camera.  
-The second key is used to reset/center the virtual cursor used by the mod.  
+The first key is used in-game to lock the camera and send the mouse movement to the controller. You need to hold this key while you want to lock the camera. If you want the key to be a toggle, you can change this behavior in the general configs.  
+The second key is used to reset/center the virtual cursor used by the mod. By default the cursor is auto centered when using the controller. You can change this behavior in the general settings.  
 
 <img src="https://github.com/getItemFromBlock/Create-Tweaked-Controllers/assets/73895594/c0c5906b-151c-4954-9572-cef3e1379ced" height="400" />
 
