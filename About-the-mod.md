@@ -17,3 +17,6 @@ There is two input methods :
 - [The advanced mode](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/The-advanced-input-mode)
   
 The simple mode is enabled by default. this mode will behave like the first version of the mod; it will take inputs from your gamepad using the layout provided by GLFW. You might prefer this mode if you have a compatible gamepad, as it does not requires any settings to work. However if you don't have a gamepad, or if you have something like a joystick or if you just want to remap your bindings you will need to use the advanced mode.
+
+## Notice for Nintendo users
+Using a Nintendo controller might require more work, please take a look at [this issue](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/issues/1).
