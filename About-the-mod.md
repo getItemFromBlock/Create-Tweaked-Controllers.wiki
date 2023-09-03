@@ -1,7 +1,7 @@
 This mod aims to extend the [Create](https://github.com/Creators-of-Create/Create)'s linked controller by adding an advanced variant: the Tweaked Linked Controller.  
 It was made with [Valkyrien Skies](https://github.com/ValkyrienSkies/Valkyrien-Skies-2)' clockwork in mind. While I can't guarantee that it will work out of the box when Create: Aeronautics comes out, it should work with it the same way it works with Clockwork.  
-Current version of Minecraft is 1.18.2, and the currently supported versions of create are 0.5.0.g - 0.5.0.i.  
-Create 0.5.1+ and future versions of Minecraft are planned.  
+Current version of Minecraft is 1.18.2 and 1.19.2, and the currently supported versions of create are 0.5.1+.  
+Future versions of Minecraft are planned.  
 
 ## The tweaked controller
 
