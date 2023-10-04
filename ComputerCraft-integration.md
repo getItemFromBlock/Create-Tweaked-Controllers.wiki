@@ -6,12 +6,12 @@ The peripheral's name is "**tweaked_controller**".
   
 | Function                      | Description                                                |
 |-------------------------------|------------------------------------------------------------|
-| [hasUser()](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/_new#hasuser)                     | Returns whether or not a player is using the controller.   |
-| [getUserUUID()](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/_new#getuseruuid)                 | Returns the UUID of the player using the controller.       |
-| [getButton(index)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/_new#getbuttonindex)              | Returns the value of the button at the given index.        |
-| [getAxis(index)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/_new#getaxisindex)                | Returns the value of the axis at the given index.          |
-| [setFullPrecision(precision)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/_new#setfullprecisionprecision)   | Change the axis precision mode.                            |
-| [isFullPrecision()](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/_new#isfullprecision)             | Returns whether or not the controller uses full precision. |
+| [hasUser()](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#hasuser)                     | Returns whether or not a player is using the controller.   |
+| [getUserUUID()](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#getuseruuid)                 | Returns the UUID of the player using the controller.       |
+| [getButton(index)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#getbuttonindex)              | Returns the value of the button at the given index.        |
+| [getAxis(index)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#getaxisindex)                | Returns the value of the axis at the given index.          |
+| [setFullPrecision(precision)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#setfullprecisionprecision)   | Change the axis precision mode.                            |
+| [isFullPrecision()](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#isfullprecision)             | Returns whether or not the controller uses full precision. |
 
 ----
 
@@ -114,7 +114,7 @@ _precision : boolean_ - Whether or not to use full precision mode.
 ### isFullPrecision()
   
 &nbsp;&nbsp;&nbsp;
-Returns whether or not the controller is using full precision mode. See [setFullPrecision(precision)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/_new#setfullprecisionprecision) for more info.
+Returns whether or not the controller is using full precision mode. See [setFullPrecision(precision)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#setfullprecisionprecision) for more info.
   
 &nbsp;&nbsp;&nbsp;
 **Returns**
@@ -126,8 +126,8 @@ _boolean_ - Whether or not the controller is using full precision mode.
 
 | Event                         | Description                                                      |
 |-------------------------------|------------------------------------------------------------------|
-| [controller_start_using](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/_new#controller_start_using)        | Fired when a player starts using the Tweaked Lectern Controller. |
-| [controller_stop_using](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/_new#controller_stop_using)         | Fired when a player stops using the Tweaked Lectern Controller.  |
+| [controller_start_using](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#controller_start_using)        | Fired when a player starts using the Tweaked Lectern Controller. |
+| [controller_stop_using](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#controller_stop_using)         | Fired when a player stops using the Tweaked Lectern Controller.  |
 
 ----
 
