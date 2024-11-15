@@ -45,6 +45,7 @@ _[string](https://www.lua.org/manual/5.1/manual.html#5.4) | nil_ - The UUID of t
   
 &nbsp;&nbsp;&nbsp;
 Returns the value of the button at the given index.
+See [Gamepad buttons](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#gamepad-buttons) for a list of all buttons
   
 &nbsp;&nbsp;&nbsp;
 **Parameters**
@@ -70,6 +71,7 @@ If _index_ is outside of the range [1-15]
   
 &nbsp;&nbsp;&nbsp;
 Returns the value of the axis at the given index.
+See [Gamepad axis](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#gamepad-axis) for a list of all axis
   
 &nbsp;&nbsp;&nbsp;
 **Parameters**
