@@ -161,19 +161,36 @@ Below are the mappings between the controller's buttons and the peripheral's [ge
 
 <img src="https://github.com/user-attachments/assets/1c88296c-c3ab-49c4-b5e7-57d6c0bb71cd" height="400" />
 
-| Button ID | Button Name                           |
-|-----------|---------------------------------------|
-| 1         | Face Button Down |
-| 2         | Face Button Right |
-| 3         | Face Button Left |
-| 4         | Face Button Up |
-| 0         | Face button Right |
-| 0         | Face button Right |
-| 0         | Face button Right |
+| Button ID | Button Name        |
+|-----------|--------------------|
+| 1         | Face Button Down   |
+| 2         | Face Button Right  |
+| 3         | Face Button Left   |
+| 4         | Face Button Up     |
+| 5         | Left Bumper        |
+| 6         | Right Bumper       |
+| 7         | Back               |
+| 8         | Start              |
+| 9         | Guide              |
+| 10        | Left Stick         |
+| 11        | Right Stick        |
+| 12        | D-Pad Up           |
+| 13        | D-Pad Right        |
+| 14        | D-Pad Down         |
+| 15        | D-Pad Left         |
+
 # Gamepad axis
 
 Below are the mappings between the controller's axisand the peripheral's [getAxis(index)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#getaxisindex) IDs.
 
 <img src="https://github.com/user-attachments/assets/de0702b2-d6cc-4ff9-a817-04d8ee8ffd01" height="400" />
 
+| Axis ID | Axis Name        |
+|---------|------------------|
+| 1       | Left Joystick X  |
+| 2       | Left Joystick Y  |
+| 3       | Right Joystick X |
+| 4       | Right Joystick Y |
+| 5       | Left Trigger     |
+| 6       | Right Trigger    |
 
