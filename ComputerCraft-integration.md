@@ -154,3 +154,26 @@ Fired when a player stops using the Tweaked Lectern Controller.
   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 _uuid : [string](https://www.lua.org/manual/5.1/manual.html#5.4)_ - The UUID of the player who stopped using the controller.
+
+# Gamepad buttons
+
+Below are the mappings between the controller's buttons and the peripheral's [getButton(index)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#getbuttonindex) IDs.
+
+<img src="https://github.com/user-attachments/assets/1c88296c-c3ab-49c4-b5e7-57d6c0bb71cd" height="400" />
+
+| Button ID | Button Name                           |
+|-----------|---------------------------------------|
+| 1         | Face Button Down |
+| 2         | Face Button Right |
+| 3         | Face Button Left |
+| 4         | Face Button Up |
+| 0         | Face button Right |
+| 0         | Face button Right |
+| 0         | Face button Right |
+# Gamepad axis
+
+Below are the mappings between the controller's axisand the peripheral's [getAxis(index)](https://github.com/getItemFromBlock/Create-Tweaked-Controllers/wiki/ComputerCraft-integration#getaxisindex) IDs.
+
+<img src="https://github.com/user-attachments/assets/de0702b2-d6cc-4ff9-a817-04d8ee8ffd01" height="400" />
+
+
